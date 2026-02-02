@@ -43,7 +43,7 @@ int main()
 
     if (!MainPlayer.isAlive())
     {
-        Log::LogMessage(LOG_DEFAULT, "our hero has perished! you must try again!");
+        Log::LogMessage(LOG_DEFAULT, " our hero has perished! you must try again!");
     }
 
     Log::LogMessage(LOG_DEFAULT, "Thanks for playing!");
