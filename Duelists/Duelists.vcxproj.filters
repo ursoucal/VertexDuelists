@@ -22,12 +22,6 @@
     <Filter Include="Header Files\Characters">
       <UniqueIdentifier>{aa1fe62d-15fb-4e10-93b2-57fc4fbe64b1}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Log">
-      <UniqueIdentifier>{99f6b571-51d6-4c51-9481-59265c59330e}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source Files\Log">
-      <UniqueIdentifier>{7d46310e-7a86-424e-9162-c543b2715657}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -42,9 +36,6 @@
     <ClCompile Include="Enemy.cpp">
       <Filter>Source Files\Characters</Filter>
     </ClCompile>
-    <ClCompile Include="Log.cpp">
-      <Filter>Source Files\Log</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Character.h">
@@ -55,9 +46,6 @@
     </ClInclude>
     <ClInclude Include="Enemy.h">
       <Filter>Header Files\Characters</Filter>
-    </ClInclude>
-    <ClInclude Include="Log.h">
-      <Filter>Header Files\Log</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

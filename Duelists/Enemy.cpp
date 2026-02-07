@@ -22,19 +22,23 @@ void Enemy::IncreaseDifficulty(int RoundNumber)
 	case 2:
 		Health += RoundNumber;
 		Name = "Goblin Warrior";
+		break;
 	case 3:
 		Health += RoundNumber;
 		AttackPower += RoundNumber;
 		Name = "Gladiator";
+		break;
 	case 4:
 		Health += RoundNumber;
 		AttackPower += RoundNumber;
 		Name = "Beserker";
+		break;
 	case 5:
 		Health += RoundNumber;
 		AttackPower += RoundNumber;
 		Armor += RoundNumber / 2;
 		Name = "Knight Champion";
+		break;
 	}
 
 }

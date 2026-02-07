@@ -1,5 +1,6 @@
 #include "Character.h"
 #include <iostream>
+#include "raylib.h"
 
 
 Character::Character(int Health, int AttackPower, int Armor, std::string Name) : Health(Health), AttackPower(AttackPower), Armor(Armor), Name(Name) {}
@@ -8,7 +9,8 @@ void Character::UpdateHealth(int Amount)
 {
 	Health += Amount;
 	if (Health <= 0) Health = 0;
-	std::cout << Name << " has " << Health << " health remaining!" << std::endl;
+
+	DrawText((Name + " has " + std::to_string(Health) + " health remaining!").c_str(), 10, 180, 20, LIGHTGRAY);
 }
 
 void Character::UpdateStamina(int Amount)
