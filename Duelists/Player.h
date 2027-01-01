@@ -1,12 +1,17 @@
 #pragma once
-#include "character.h"
+#include "Character.h"
 
-class Player : public Character
+class Player : public Character 
 {
 public:
-	//pass arguments to chracter parent
-	Player(int Health, int AttackPower, int Armor, std::string Name);
-
+	Player(int MaxHealth, int AtkPower, int Armor, int MaxStamina, std::string Name);
 	Action ChooseAction() override;
 
 };
+
+
+/*
+Public members of Character remain public in Player.
+Protected members of Character remain protected in Player.
+Private members of Character remain inaccessible in Player (though Player can access them indirectly via public or protected methods in Character).
+*/

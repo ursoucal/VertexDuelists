@@ -5,15 +5,20 @@
 class Enemy : public Character
 {
 public:
-	//pass arguments to chracter parent
-	Enemy(int Health, int AttackPower, int Armor, std::string Name);
+	Enemy(int MaxHealth, int AtkPower, int Armor, int MaxStamina, std::string Name);
 
 	Action ChooseAction() override;
 	void IncreaseDifficulty(int RoundNumber);
 
 private:
 
-	std::mt19937 RNG;
+	std::mt19937 Generator;
 	std::uniform_int_distribution<> Distribution;
-
 };
+
+
+/*
+Public members of Character remain public in Player.
+Protected members of Character remain protected in Player.
+Private members of Character remain inaccessible in Player (though Player can access them indirectly via public or protected methods in Character).
+*/

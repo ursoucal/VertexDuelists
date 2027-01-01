@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+#Course Notes
+Duelists/Challenges.txt
+Duelists/GameConcept.txt
+Duelists/LambdaReference.cpp
