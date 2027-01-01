@@ -366,3 +366,6 @@ FodyWeavers.xsd
 Duelists/Challenges.txt
 Duelists/GameConcept.txt
 Duelists/LambdaReference.cpp
+
+#.vscode/
+.vscode/
